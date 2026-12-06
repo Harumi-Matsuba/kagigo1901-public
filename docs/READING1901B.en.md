@@ -91,12 +91,13 @@
 | digits | reading with the table |
 |---|---|
 | `12362 12474` yooni … nareri | キテウスル (様ニ … ナレリ) |
-| mata `42210 61139 11482 42109 8003` Ki{b/k}arazareba | コウタイヘイノスウハ[80]ガ (… ザレバ) |
+| mata `42210 61139 11482 42109 8003` Kibarazareba | コウタイヘイノスウハ[80]ガ (気張ラザレバ) |
 | `48456 241` mitasigatasi Tamura | ノゾミオ (充タシ難シ) |
 
-"It has come about that … returns home. Also, as to the number of relief troops, unless the Minister …, the wish is hard to meet. Tamura."
+"It has [nearly] come about that he returns home. Also, as to the number of relief troops, unless the Minister presses hard, the wish is hard to meet. Tamura."
 
-- The romaji after `[80]ガ` is Kibarazareba (Claude's re-reading, Sonnet) or Kikarazareba (Codex); 気張ラザレバ ("unless he presses hard") and 決マラザレバ ("unless it is settled") have been considered, and the word is left open. The word after yooni is kobo (Codex, Sonnet); what it stands for is not known.
+- The romaji after `[80]ガ` is taken as **Kibarazareba (気張ラザレバ, "unless he presses hard")** (6 Dec 2026). The third letter is read b by Claude's re-reading, Sonnet and S. Tomokiyo, who looked at the image ("b, not k", e-mail of 15 Nov 2026); Codex reads k. The human reading is put first.
+- The word after yooni is written **kobo** on the image: the first letter is a k with a small kick on the right (Codex, Sonnet, Claude on a second look). The sense calls for **hobo (略ボ, "nearly")**: "帰朝スル様ニ略ボナレリ", "it has nearly come about that he returns home". This was suggested by S. Tomokiyo, and Claude's first re-reading was also hobo. It is given as 〔略ボ〕, a slip of the pen; conjecture.
 
 ## Numbers
 | telegram | pairs | values in the table | pairs counted as read | digit agreement with the second reader |
